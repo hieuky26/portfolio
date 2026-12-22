@@ -36,7 +36,7 @@
     "@type": "Person",
     "name": profile.name,
     "jobTitle": profile.role,
-    "worksFor": {"@type": "Organization", "name": profile.company, "url": profile.company_url},
+    "worksFor": {"@type": "Organization", "name": profile.company},
     "address": {"@type": "PostalAddress", "addressLocality": profile.location},
     "url": site_root ~ "/",
     "image": site_root ~ asset(profile.photo),
@@ -214,7 +214,7 @@ document.documentElement.classList.add("js");
           <h3>{{ job.company }}</h3>
           {% if job.current %}<span class="now">{{ ui.labels.current }}</span>{% endif %}
           <p>{{ job.role }}</p>
-          <p class="mono">{{ job.time }}</p>
+          {% if job.time %}<p class="mono">{{ job.time }}</p>{% endif %}
           {% if job.location %}<p>{{ job.location }}</p>{% endif %}
         </div>
         <div>
@@ -244,7 +244,7 @@ document.documentElement.classList.add("js");
   </div>
 </section>
 
-<!-- ================= CONG CU TAI ZYXEL ================= -->
+<!-- ================= CONG CU NOI BO ================= -->
 <section id="tools" class="alt">
   <div class="wrap">
     <h2 class="reveal">{{ ui.sections.tools_title }}</h2>

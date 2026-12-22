@@ -14,7 +14,7 @@ Toàn bộ nội dung nằm ở hai file Python, **không cần đụng vào HTM
 
 | File | Chứa gì |
 |---|---|
-| `content.py` | Thông tin cá nhân, kỹ năng, kinh nghiệm, học vấn, dự án, công cụ tại Zyxel |
+| `content.py` | Thông tin cá nhân, kỹ năng, kinh nghiệm, học vấn, dự án, công cụ nội bộ |
 | `ui.py` | Nhãn giao diện: menu, tiêu đề mục, nút bấm, mô tả SEO |
 
 Chỗ nào cần song ngữ thì viết dạng `{"en": "...", "vi": "..."}`; chỗ nào dùng chung

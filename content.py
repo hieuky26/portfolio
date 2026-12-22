@@ -34,11 +34,11 @@ PROFILE = {
     "photo_w": 900,
     "photo_h": 1125,
     "role": {
-        "en": "System Integration Engineer",
-        "vi": "Kỹ sư Tích hợp Hệ thống",
+        "en": "Digital Transformation Engineer",
+        "vi": "Kỹ sư Chuyển đổi số",
     },
-    "company": "Zyxel Networks Việt Nam",
-    "company_url": "https://www.zyxel.com/vn",
+    "company": "Công ty TNHH TM và Phát triển Công nghệ DTL",
+    "company_url": "",                                 # de "" thi ten cong ty hien dang chu thuong
     "tagline": {
         "en": "I integrate networking hardware with back-end systems, and automate the parts that repeat.",
         "vi": "Tôi tích hợp thiết bị mạng với hệ thống back-end, và tự động hoá những phần lặp đi lặp lại.",
@@ -63,11 +63,11 @@ PROFILE = {
     },
     "email": "lehieuky26@gmail.com",
     "work_email": "Ky.Le@zyxel.ai.vn",                 # de "" neu khong muon hien email cong ty
-    "phone": "0929 331 521",
-    "phone_href": "+84929331521",
+    "phone": "0762 613 933",
+    "phone_href": "+84762613933",
     "location": {"en": "Ho Chi Minh City, Vietnam", "vi": "TP. Hồ Chí Minh, Việt Nam"},
     "github": "https://github.com/hieuky26",
-    "linkedin": "",                                    # TODO: dan link LinkedIn neu co
+    "linkedin": "https://www.linkedin.com/in/lehieuky26",
     "website": "https://hieuky.is-a.dev",
     "cv_url": "",                                      # TODO: link CV PDF -> se hien nut "Download CV"
 }
@@ -76,7 +76,6 @@ PROFILE = {
 # Muon bat lai thi dien so THAT vao, vi du:
 #   {"value": "100+", "label": {"en": "Devices managed",  "vi": "Thiết bị quản trị"}},
 #   {"value": "10+",  "label": {"en": "Systems deployed", "vi": "Hệ thống triển khai"}},
-# Tranh dung "so nam kinh nghiem" vi se lech voi moc 06/2026 o phan Kinh nghiem.
 STATS = []
 
 
@@ -179,12 +178,14 @@ SKILLS = [
 # --------------------------------------------------------------------------
 EXPERIENCE = [
     {
-        "company": "Zyxel Networks Việt Nam",
-        "role": {"en": "System Integration Engineer", "vi": "Kỹ sư Tích hợp Hệ thống"},
-        "time": {"en": "Jun 2026 - Present", "vi": "06/2026 - Nay"},
+        "company": "Công ty TNHH TM và Phát triển Công nghệ DTL",
+        "role": {"en": "Digital Transformation Engineer", "vi": "Kỹ sư Chuyển đổi số"},
+        "time": {"en": "Jul 2023 - Present", "vi": "07/2023 - Nay"},
         "current": True,
         "location": {"en": "Ho Chi Minh City", "vi": "TP. Hồ Chí Minh"},
         "points": [
+            {"en": "Surveyed the manual Excel processes of 4 departments (technical support, warehouse, logistics and sales) and moved them to shared digital systems, from requirements and pilot through to training and handover.",
+             "vi": "Khảo sát quy trình thủ công trên Excel tại 4 bộ phận (hỗ trợ kỹ thuật, kho vận, logistics, kinh doanh) và chuyển sang hệ thống số tập trung, từ thu thập yêu cầu, chạy thử đến đào tạo và bàn giao."},
             {"en": "Integrate Zyxel access points, switches and firewalls with the Linux back-end services behind them, from client association through to the database.",
              "vi": "Tích hợp access point, switch, firewall Zyxel với các dịch vụ back-end trên Linux phía sau, từ lúc client kết nối tới tận cơ sở dữ liệu."},
             {"en": "Deploy and operate the Wi-Fi advertising stack (MongoDB, Redis, Elasticsearch, MySQL, FreeRADIUS, Nginx) on Ubuntu servers.",
@@ -201,20 +202,6 @@ EXPERIENCE = [
              "vi": "Tự động hoá báo cáo định kỳ: slide báo cáo tuần được sinh từ ghi chú công việc thay vì làm thủ công."},
         ],
         "tech": ["Ubuntu", "Python", "SSH", "FreeRADIUS", "MongoDB", "Nginx", "MySQL", "GLPI", "Docker", "Bitrix24"],
-    },
-    {
-        "company": "NewAI",
-        "role": {"en": "Data Analyst Intern", "vi": "Thực tập sinh Phân tích Dữ liệu"},
-        "time": {"en": "Jul 2023 - Jan 2024", "vi": "07/2023 - 01/2024"},
-        "current": False,
-        "location": {"en": "Ho Chi Minh City", "vi": "TP. Hồ Chí Minh"},
-        "points": [
-            {"en": "Cleaned and analysed production datasets, then built the visualisation layer the team used for reviews.",
-             "vi": "Làm sạch và phân tích dữ liệu thực tế, xây lớp trực quan hoá cho team dùng khi review."},
-            {"en": "Wrote Python pipelines to replace manual spreadsheet steps in the reporting flow.",
-             "vi": "Viết pipeline Python thay thế các bước thao tác Excel thủ công trong quy trình báo cáo."},
-        ],
-        "tech": ["Python", "Pandas", "SQL", "Matplotlib"],
     },
 ]
 
@@ -234,15 +221,15 @@ EDUCATION = [
 
 
 # --------------------------------------------------------------------------
-# 4b. CONG CU TAI ZYXEL (lay tu slide "Digitalizing daily operations at Zyxel Vietnam", 11/2026)
+# 4b. CONG CU NOI BO (lay tu slide "Digitalizing daily operations at Zyxel Vietnam", 11/2026)
 #     Chi dua noi dung cong khai duoc: KHONG dua so lieu kho/RMA noi bo, IP, may chu,
 #     tinh trang bao mat hay anh man hinh noi bo len day.
 # --------------------------------------------------------------------------
 ZYXEL_TOOLS = {
     "intro": {
-        "en": "Many daily processes at the Vietnam office still ran on Excel files. "
+        "en": "Many daily processes still ran on Excel files. "
               "These are the tools I built to replace them.",
-        "vi": "Nhiều quy trình hằng ngày ở văn phòng Việt Nam vẫn chạy trên file Excel. "
+        "vi": "Nhiều quy trình hằng ngày vẫn chạy trên file Excel. "
               "Đây là những công cụ tôi xây để thay thế chúng.",
     },
     "cases": [
