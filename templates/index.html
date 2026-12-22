@@ -251,10 +251,10 @@ document.documentElement.classList.add("js");
     <p class="lead sec-lead reveal">{{ tools.intro }}</p>
 
     {% for c in tools.cases %}
-    <article class="case{% if loop.index is even %} case--flip{% endif %} reveal">
-      <figure class="shot">
+    <article class="case{% if not c.image %} case--text{% elif loop.index is even %} case--flip{% endif %} reveal">
+      {% if c.image %}<figure class="shot">
         <img src="{{ asset(c.image) }}" alt="{{ c.image_alt }}" width="{{ c.image_w }}" height="{{ c.image_h }}" loading="lazy" decoding="async">
-      </figure>
+      </figure>{% endif %}
       <div class="case__body">
         <span class="kind">{{ c.kind }}</span>
         <h3>{{ c.name }}</h3>

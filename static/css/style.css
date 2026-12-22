@@ -294,7 +294,7 @@ h1 {
 .edu p { color: var(--muted); }
 .edu .mono { color: var(--accent-ink); }
 
-/* ---------- Cong cu tai Zyxel: moi cong cu mot the lon ---------- */
+/* ---------- Cong cu noi bo: moi cong cu mot the lon ---------- */
 .case {
   display: grid; grid-template-columns: 7fr 5fr; gap: 1.5rem 2.5rem;
   grid-template-areas: "shot body" "metrics metrics" "tech tech";
@@ -302,6 +302,7 @@ h1 {
   background: var(--surface-2); border: 1px solid var(--line); border-radius: var(--r);
 }
 .case--flip { grid-template-columns: 5fr 7fr; grid-template-areas: "body shot" "metrics metrics" "tech tech"; }
+.case.case--text { grid-template-columns: 1fr; grid-template-areas: "body" "metrics" "tech"; }
 .shot { grid-area: shot; align-self: start; }
 .shot img {
   display: block; width: 100%; height: auto;

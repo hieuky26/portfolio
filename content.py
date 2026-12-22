@@ -62,7 +62,7 @@ PROFILE = {
         ),
     },
     "email": "lehieuky26@gmail.com",
-    "work_email": "Ky.Le@zyxel.ai.vn",                 # de "" neu khong muon hien email cong ty
+    "work_email": "",                                  # de "" neu khong muon hien email cong ty
     "phone": "0762 613 933",
     "phone_href": "+84762613933",
     "location": {"en": "Ho Chi Minh City, Vietnam", "vi": "TP. Hồ Chí Minh, Việt Nam"},
@@ -87,7 +87,7 @@ SKILLS = [
         "group": {"en": "Networking & Infrastructure", "vi": "Hạ tầng & Mạng"},
         "icon": "network",
         "items": [
-            {"name": "Zyxel AP / Switch / Firewall",
+            {"name": "AP / Switch / Firewall",
              "detail": {"en": "Provisioning, radio profiles, VLAN and firmware operations across fleets of devices.",
                         "vi": "Cấu hình, radio profile, VLAN và nâng cấp firmware cho số lượng lớn thiết bị."}},
             {"name": "SSH Automation",
@@ -186,16 +186,16 @@ EXPERIENCE = [
         "points": [
             {"en": "Surveyed the manual Excel processes of 4 departments (technical support, warehouse, logistics and sales) and moved them to shared digital systems, from requirements and pilot through to training and handover.",
              "vi": "Khảo sát quy trình thủ công trên Excel tại 4 bộ phận (hỗ trợ kỹ thuật, kho vận, logistics, kinh doanh) và chuyển sang hệ thống số tập trung, từ thu thập yêu cầu, chạy thử đến đào tạo và bàn giao."},
-            {"en": "Integrate Zyxel access points, switches and firewalls with the Linux back-end services behind them, from client association through to the database.",
-             "vi": "Tích hợp access point, switch, firewall Zyxel với các dịch vụ back-end trên Linux phía sau, từ lúc client kết nối tới tận cơ sở dữ liệu."},
+            {"en": "Integrate access points, switches and firewalls with the Linux back-end services behind them, from client association through to the database.",
+             "vi": "Tích hợp access point, switch, firewall với các dịch vụ back-end trên Linux phía sau, từ lúc client kết nối tới tận cơ sở dữ liệu."},
             {"en": "Deploy and operate the Wi-Fi advertising stack (MongoDB, Redis, Elasticsearch, MySQL, FreeRADIUS, Nginx) on Ubuntu servers.",
              "vi": "Triển khai và vận hành stack quảng cáo Wi-Fi (MongoDB, Redis, Elasticsearch, MySQL, FreeRADIUS, Nginx) trên server Ubuntu."},
             {"en": "Built an internal tool that pushes CLI templates to hundreds of access points and switches over SSH, with mandatory dry-run and per-device logs.",
              "vi": "Xây công cụ nội bộ đẩy template lệnh CLI xuống hàng trăm access point và switch qua SSH, bắt buộc dry-run và ghi log từng thiết bị."},
             {"en": "Handle captive-portal and RADIUS authentication issues end to end, from client association to the SQL backend.",
              "vi": "Xử lý trọn vẹn sự cố captive portal và xác thực RADIUS, từ lúc client kết nối tới backend SQL."},
-            {"en": "Built the Zyxel Helpdesk (GLPI) and the Shipment Calculator to replace the Excel files used for demo stock, RMA and shipments.",
-             "vi": "Xây Zyxel Helpdesk (GLPI) và Shipment Calculator thay các file Excel theo dõi kho demo, RMA và tính shipment."},
+            {"en": "Built a helpdesk on GLPI and a shipment calculator to replace the Excel files used for demo stock, RMA and shipments.",
+             "vi": "Xây hệ thống helpdesk trên GLPI và công cụ tính shipment thay các file Excel theo dõi kho demo, RMA và tính shipment."},
             {"en": "Set up Bitrix24 workflows and integrations: real-time attendance sync, devices by serial, approvals and auto-generated CO/CQ.",
              "vi": "Dựng quy trình và tích hợp trên Bitrix24: đồng bộ chấm công tức thời, thiết bị theo serial, quy trình duyệt và tự sinh CO/CQ."},
             {"en": "Automate recurring reporting so weekly status decks are generated from task notes instead of assembled by hand.",
@@ -221,11 +221,11 @@ EDUCATION = [
 
 
 # --------------------------------------------------------------------------
-# 4b. CONG CU NOI BO (lay tu slide "Digitalizing daily operations at Zyxel Vietnam", 11/2026)
+# 4b. CONG CU NOI BO
 #     Chi dua noi dung cong khai duoc: KHONG dua so lieu kho/RMA noi bo, IP, may chu,
 #     tinh trang bao mat hay anh man hinh noi bo len day.
 # --------------------------------------------------------------------------
-ZYXEL_TOOLS = {
+INTERNAL_TOOLS = {
     "intro": {
         "en": "Many daily processes still ran on Excel files. "
               "These are the tools I built to replace them.",
@@ -234,7 +234,7 @@ ZYXEL_TOOLS = {
     },
     "cases": [
         {
-            "name": "Zyxel Helpdesk",
+            "name": "Helpdesk",
             "kind": {"en": "Web · support, demo loans and RMA", "vi": "Web · hỗ trợ, mượn demo và RMA"},
             "summary": {
                 "en": "One system for customers, engineers and the warehouse, replacing the Excel "
@@ -242,11 +242,7 @@ ZYXEL_TOOLS = {
                 "vi": "Một hệ thống chung cho khách hàng, kỹ sư và kho, thay cho các file Excel "
                       "theo dõi kho demo và thiết bị RMA.",
             },
-            "image": "/static/img/work/helpdesk-portal.webp",
-            "image_w": 1280, "image_h": 915,
-            "image_alt": {"en": "Zyxel Helpdesk public portal", "vi": "Cổng hỗ trợ công khai của Zyxel Helpdesk"},
-            "link": "https://support.zyxel.net.vn",
-            "link_label": "support.zyxel.net.vn",
+            "link": "",
             "points": [
                 {"en": "Customers send support, demo-loan or RMA requests without logging in, then follow "
                        "them with a tracking code.",
@@ -257,9 +253,9 @@ ZYXEL_TOOLS = {
                  "vi": "Nhân viên xử lý ticket có SLA (hỗ trợ 4 giờ, RMA 1 ngày), quản lý theo serial, "
                        "cho mượn và nhật ký trạng thái không sửa được."},
                 {"en": "RMA units are tracked step by step to and from HQ; any list exports to PDF or "
-                       "Excel in the Zyxel template.",
+                       "Excel in the company template.",
                  "vi": "Thiết bị RMA được theo dõi từng bước đi và về từ HQ; mọi danh sách xuất PDF, "
-                       "Excel theo mẫu Zyxel."},
+                       "Excel theo mẫu công ty."},
                 {"en": "Built on GLPI 12 with no core changes: all customisation lives in 3 custom plugins, "
                        "behind an Nginx gateway, with MySQL in Docker.",
                  "vi": "Nền GLPI 12, không sửa lõi: toàn bộ tuỳ biến nằm trong 3 plugin tự viết, "
@@ -276,7 +272,7 @@ ZYXEL_TOOLS = {
             "tech": ["GLPI 12", "PHP plugins", "Nginx", "MySQL 8.4", "Docker"],
         },
         {
-            "name": "Zyxel Shipment Calculator",
+            "name": "Shipment Calculator",
             "kind": {"en": "Windows app + web", "vi": "Ứng dụng Windows + bản web"},
             "summary": {
                 "en": "Weight and volume for multi-list shipments, replacing the \"TÍNH SHIPMENT\" "
@@ -284,9 +280,6 @@ ZYXEL_TOOLS = {
                 "vi": "Tính khối lượng và thể tích cho lô hàng nhiều list, thay sheet Excel "
                       "\"TÍNH SHIPMENT\". Gõ hoặc dán danh sách là có kết quả ngay.",
             },
-            "image": "/static/img/work/shipment-calculator.webp",
-            "image_w": 1400, "image_h": 840,
-            "image_alt": {"en": "Shipment Calculator result screen", "vi": "Màn hình kết quả của Shipment Calculator"},
             "link": "",
             "points": [
                 {"en": "Type a model with suggestions or paste a whole order, instead of picking each SKU "
@@ -330,8 +323,8 @@ ZYXEL_TOOLS = {
              "text": {"en": "Demo loans, warranty swaps and contracts.",
                       "vi": "Mượn demo, đổi bảo hành và hợp đồng."}},
             {"title": {"en": "Auto documents", "vi": "Tự sinh văn bản"},
-             "text": {"en": "CO/CQ certificates generated from Zyxel templates.",
-                      "vi": "CO/CQ sinh tự động theo mẫu Zyxel."}},
+             "text": {"en": "CO/CQ certificates generated from company templates.",
+                      "vi": "CO/CQ sinh tự động theo mẫu công ty."}},
             {"title": {"en": "Project P&L", "vi": "Lãi lỗ dự án"},
              "text": {"en": "Profit and loss per project on Bitrix24 instead of Excel.",
                       "vi": "Lãi lỗ từng dự án trên Bitrix24 thay file Excel."}},
@@ -347,10 +340,10 @@ ZYXEL_TOOLS = {
     "next": {
         "label": {"en": "Next", "vi": "Tiếp theo"},
         "title": {"en": "On-premise monitoring with LibreNMS",
-                  "vi": "Giám sát thiết bị Zyxel on-premise bằng LibreNMS"},
-        "text": {"en": "One self-hosted dashboard for the health of our Zyxel devices: SNMP auto-discovery, "
+                  "vi": "Giám sát thiết bị mạng on-premise bằng LibreNMS"},
+        "text": {"en": "One self-hosted dashboard for the health of network devices: SNMP auto-discovery, "
                        "status and traffic graphs, alerts when a device goes down. No licence cost.",
-                 "vi": "Một màn hình tự host theo dõi tình trạng các thiết bị Zyxel: tự tìm thiết bị qua SNMP, "
+                 "vi": "Một màn hình tự host theo dõi tình trạng các thiết bị mạng: tự tìm thiết bị qua SNMP, "
                        "biểu đồ trạng thái và băng thông, cảnh báo khi thiết bị mất kết nối. Không tốn bản quyền."},
         "status": {"en": "Planning", "vi": "Đang lên kế hoạch"},
     },

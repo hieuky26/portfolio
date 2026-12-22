@@ -96,7 +96,7 @@ def build_context(lang: str, urls: dict) -> dict:
         "experience": localize(C.EXPERIENCE, lang),
         "education": localize(C.EDUCATION, lang),
         "projects": localize(C.PROJECTS, lang),
-        "tools": localize(C.ZYXEL_TOOLS, lang),
+        "tools": localize(C.INTERNAL_TOOLS, lang),
     }
 
 
